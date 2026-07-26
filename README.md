@@ -1,6 +1,6 @@
 # Hi there, I'm Roshan 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/roshan-vernekar )
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/roshanvernekar3)
 
 Software Engineer with a focus on core Data Structures, Algorithms, and production-grade Python development. Currently building algorithmic solutions with an emphasis on time/space efficiency and clean code standards.
@@ -11,7 +11,7 @@ Software Engineer with a focus on core Data Structures, Algorithms, and producti
 
 - 🧮 **Data Structures & Algorithms:** Building a comprehensive [DSA Repository](https://github.com/roshanvernekar3/DSA) with test coverage and Big-O analysis.
 - ⚙️ **Code Quality:** Enforcing PEP 8, strict type hints, and automated CI/CD via GitHub Actions.
-- 🎯 **Target Roles:** Software Engineering / Full-Time Roles.
+- 🎯 **Target Roles:** Software Engineering/ Software Engineering - 1.
 
 ---
 
