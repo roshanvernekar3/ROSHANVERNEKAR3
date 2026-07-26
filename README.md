@@ -1,15 +1,34 @@
-# Hi, I'm Roshan Vernekar 👋
+# Hi there, I'm Roshan 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/roshan-vernekar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/roshanvernekar3)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:roshanvernekar3@gmail.com)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 
-**Software Engineer (0–2 YOE)** focused on **Backend Engineering, Distributed Systems, and Intelligent Software Solutions**. Experienced across the full Software Development Life Cycle (SDLC)—from designing core application logic and REST APIs to automating CI/CD workflows, unit testing, and resolving production infrastructure incidents.
+Software Engineer with a focus on core Data Structures, Algorithms, and production-grade Python development. Currently building algorithmic solutions with an emphasis on time/space efficiency and clean code standards.
 
 ---
 
-### 🎯 Target Role
-- **Position:** Software Engineer / Software Development Engineer (SDE-1)
+### 🚀 What I'm Focused On
+
+- 🧮 **Data Structures & Algorithms:** Building a comprehensive [DSA Repository](https://github.com/roshanvernekar3/DSA) with test coverage and Big-O analysis.
+- ⚙️ **Code Quality:** Enforcing PEP 8, strict type hints, and automated CI/CD via GitHub Actions.
+- 🎯 **Target Roles:** Software Engineering / Full-Time Roles.
 
 ---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** Python, SQL, C
+- **Developer Tools:** Git, GitHub Actions, VS Code, Linux/Bash, Postman, VS Code, Eclipse, CANalyzer, Ganache, Remix IDE 
+
+---
+
+### 📊 Featured Repositories
+
+| Repository | Focus | Key Highlights |
+| :--- | :--- | :--- |
+| 🚀 [**DSA**]Maintaining a structured [DSA Repository](https://github.com/roshanvernekar3/DSA) and an active [LeetCode Solutions Repository](https://github.com/roshanvernekar3) with test coverage and Big-O analysis.
+- ⚙️ **Code Quality:** Enforcing PEP 8, strict type hints, and automated CI/CD via GitHub Actions.
+
+---
+
+⚡ *Fun fact: Always looking for optimal $O(1)$ space solutions where possible!*
