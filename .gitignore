@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# VS Code
+.vscode/
+
+# Temporary files
+assets/temp.png
+
+# OS
+.DS_Store
+Thumbs.db

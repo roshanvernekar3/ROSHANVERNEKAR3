@@ -1,0 +1,22 @@
+{
+  "name": "Roshan Vernekar",
+  "username": "ROSHANVERNEKAR3",
+  "role": "Software Engineer",
+  "company": "Accenture",
+  "location": "Bengaluru, India",
+  "skills": [
+    "Python",
+    "C#",
+    ".NET",
+    "SQL",
+    "Git",
+    "DSA"
+  ],
+  "learning": [
+    "AI Engineering",
+    "System Design",
+    "Machine Learning"
+  ],
+  "github": "https://github.com/ROSHANVERNEKAR3",
+  "linkedin": "https://linkedin.com/in/roshan-vernekar",
+}
