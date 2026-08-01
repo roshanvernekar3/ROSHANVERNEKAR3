@@ -1,81 +1,45 @@
-from PIL import Image
+from ascii import ASCIIConverter
+from animation import AnimationEngine
+from terminal import Terminal
+from pathlib import Path
 
-INPUT = "assets/source-prepped.png"
-OUTPUT = "avi-ascii.svg"
+converter = ASCIIConverter(width=100)
+rows = converter.convert("assets/source-prepped.png")
 
-RAMP = " .`:-=+*#%@"
+anim = AnimationEngine()
 
-WIDTH = 100
-
-img = Image.open(INPUT).convert("L")
-
-aspect = img.height / img.width
-height = int(WIDTH * aspect * 0.55)
-
-img = img.resize((WIDTH, height))
-
-pixels = list(img.getdata())
-
-rows = []
-
-for y in range(height):
-    line = ""
-    for x in range(WIDTH):
-        pixel = pixels[y * WIDTH + x]
-        index = pixel * (len(RAMP) - 1) // 255
-        line += RAMP[index]
-    rows.append(line)
+body = anim.build(rows)
 
 font_size = 8
-line_height = 9
+line_height = 10
 
-svg_height = (height + 2) * line_height
-svg_width = WIDTH * 5
+svg = f"""
+<svg
+xmlns="http://www.w3.org/2000/svg"
+width="760"
+height="600"
+viewBox="0 0 760 600">
 
-svg = []
+{terminal.header()}
 
-svg.append(f'''<svg xmlns="http://www.w3.org/2000/svg"
-width="{svg_width}"
-height="{svg_height}"
-viewBox="0 0 {svg_width} {svg_height}"
-style="background:#0d1117">''')
+{terminal.prompt()}
 
-svg.append(f'''
 <style>
-text {{
-font-family: Consolas, monospace;
-font-size:{font_size}px;
-fill:#58a6ff;
+
+text{{
+font-family:Consolas,monospace;
+font-size:8px;
+fill:#c9d1d9;
 white-space:pre;
 }}
+
 </style>
-''')
 
-for i, row in enumerate(rows):
+{body}
 
-    delay = i * 0.05
+</svg>
+"""
 
-    svg.append(f'''
-<text
-x="10"
-y="{20+i*line_height}"
-opacity="0">
+Path("output/avi-ascii.svg").write_text(svg, encoding="utf-8")
 
-<animate
-attributeName="opacity"
-from="0"
-to="1"
-begin="{delay}s"
-dur="0.1s"
-fill="freeze"/>
-
-{row}
-</text>
-''')
-
-svg.append("</svg>")
-
-with open(OUTPUT, "w", encoding="utf-8") as f:
-    f.write("\n".join(svg))
-
-print("Saved", OUTPUT)
+print("✅ output/avi-ascii.svg created")
